@@ -12,5 +12,5 @@ Frontend Developer building enterprise Angular applications remotely for a US-ba
 Angular · TypeScript · JavaScript · HTML5 · CSS3 · REST APIs · Chart.js · Git · Postman · Java · Selenium
 
 ## Featured projects
-- Angular Utility Dashboard — outage-style dashboard with RBAC, filters, pagination and charts (in progress)
+- Angular Expense Tracker — personal project for tracking expenses
 - Selenium Java Automation — Page Object Model test framework with TestNG and Maven (in progress)
