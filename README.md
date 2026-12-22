@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Akshay Kumar
 
-<!--
-**Akshay01645/Akshay01645** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer building enterprise Angular applications remotely for a US-based product company.
 
-Here are some ideas to get you started:
+- Currently working with Angular 20/21, TypeScript and REST APIs
+- Interested in role-based access control, dashboards, payments and data visualisation
+- Also trained in Java with Selenium for test automation
+- MCA, SRM University Chennai (2024)
+- Based in India and open to relocation for the right role
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+Angular · TypeScript · JavaScript · HTML5 · CSS3 · REST APIs · Chart.js · Git · Postman · Java · Selenium
+
+## Featured projects
+- Angular Utility Dashboard — outage-style dashboard with RBAC, filters, pagination and charts (in progress)
+- Selenium Java Automation — Page Object Model test framework with TestNG and Maven (in progress)
